@@ -1,0 +1,5 @@
+/* Header Imports */
+@import '../../components/Header/Header.scss';
+@import '../../components/Header/Logo.scss';
+@import '../../components/Header/NavMenu.scss';
+@import '../../components/Header/UserImg.scss';
